@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreAItive - Build Your Personal Brand</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #1a1a1a;
+      color: #ffffff;
+    }
+    .glow-button {
+      transition: all 0.3s ease;
+      background: linear-gradient(45deg, #a855f7, #3b82f6);
+      border: none;
+      padding: 12px 24px;
+      border-radius: 25px;
+      box-shadow: 0 0 10px rgba(168, 85, 247, 0.5);
+    }
+    .glow-button:hover {
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.8);
+      transform: scale(1.05);
+    }
+    .section-card {
+      background: #2d2d2d;
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .section-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(168, 85, 247, 0.2);
+    }
+    .neon-text {
+      text-shadow: 0 0 12px rgba(168, 85, 247, 0.8), 0 0 20px rgba(59, 130, 246, 0.5);
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .hero-bg {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1611162617210-7d15d3a03e1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .overlap-image {
+      transform: translateY(-20%);
+      border: 4px solid #a855f7;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 hero-bg fade-in">
+    <h1 class="text-5xl md:text-7xl font-bold mb-6 neon-text leading-tight">✨ Your Face. Your Brand. Your Business.</h1>
+    <p class="text-lg md:text-2xl mb-8 max-w-3xl mx-auto">
+      We help Indian business owners grow organically on Instagram using a mix of AI avatars + real videos. Your personal brand is the new business card – and we make it shine.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-6">
+      <a href="https://wa.me/918590345468" class="glow-button text-lg font-semibold">📲 Start on WhatsApp</a>
+      <a href="#work" class="glow-button text-lg font-semibold">🎥 See Our Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8">
+      <div class="md:w-1/2 section-card fade-in">
+        <h2 class="text-4xl font-bold mb-6 neon-text">⚡ About CreAItive</h2>
+        <p class="text-lg mb-4">
+          CreAItive is where AI meets Creativity. Founded by Akshay VR (ex-software developer turned creator) and Aneesh VR (digital marketer), we’re on a mission to give every business owner a stage to shine.
+        </p>
+        <ul class="list-none space-y-2 text-lg mb-4">
+          <li>👉 No boring ads.</li>
+          <li>👉 No confusing strategies.</li>
+          <li>👉 Just powerful storytelling + modern tech.</li>
+        </ul>
+        <p class="text-lg">
+          We believe every Indian business deserves a personal brand that customers trust and follow.
+        </p>
+      </div>
+      <div class="md:w-1/2 fade-in">
+        <img src="https://media.gettyimages.com/id/618963256/photo/start-up-business-team-in-office.jpg?s=612x612&w=gi&k=20&c=eppsPVCq0LJwCD9Xgs5DQTB1ZsboF9mu6dYbXOYOxg8=" alt="Creative Team" class="w-full rounded-xl overlap-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Branding Engine -->
+  <section id="products" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="section-card fade-in mb-12">
+        <h2 class="text-4xl font-bold mb-6 neon-text">🚀 The Personal Branding Engine</h2>
+        <p class="text-lg mb-4">This is not just content. It’s a system to build your brand and grow organically:</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-4">
+          <div class="bg-gray-800 p-4 rounded-lg">
+            <p class="text-lg">🎭 4 AI Avatar Videos – Your digital twin speaks for you</p>
+          </div>
+          <div class="bg-gray-800 p-4 rounded-lg">
+            <p class="text-lg">🎥 4 Real Owner Videos – The real YOU, authentic & powerful</p>
+          </div>
+          <div class="bg-gray-800 p-4 rounded-lg">
+            <p class="text-lg">📝 We Handle Everything – from idea → script → editing → publishing</p>
+          </div>
+          <div class="bg-gray-800 p-4 rounded-lg">
+            <p class="text-lg">📲 Instagram Management Included – Consistent posting & growth</p>
+          </div>
+        </div>
+        <p class="text-lg mb-4">💰 Pricing: ₹30,000/month</p>
+        <p class="text-lg">⚡ Outcome: Within 3 months → You build authority + trust + organic leads</p>
+      </div>
+      <div class="section-card fade-in">
+        <h3 class="text-3xl font-bold mb-4 neon-text">🎬 Base Plan – Quick Impact</h3>
+        <p class="text-lg mb-4">Not ready for full branding yet? Start small:</p>
+        <ul class="list-none space-y-2 text-lg mb-4">
+          <li>✅ 1 AI-powered Ad Video for your business</li>
+          <li>✅ Just ₹2000/video</li>
+          <li>✅ Great for promotions, campaigns, or testing offers</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto section-card fade-in">
+      <h2 class="text-4xl font-bold mb-6 neon-text">🔥 Why Choose CreAItive?</h2>
+      <p class="text-lg mb-4">We’re not a boring agency. We’re creators who understand attention.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-4 rounded-lg">✅ AI-powered Content → Future-proof marketing</div>
+        <div class="bg-gray-800 p-4 rounded-lg">✅ Organic Growth → No paid ads needed</div>
+        <div class="bg-gray-800 p-4 rounded-lg">✅ Personal Branding First → Customers trust people, not logos</div>
+        <div class="bg-gray-800 p-4 rounded-lg">✅ Done-for-You System → You just show up, we do the rest</div>
+        <div class="bg-gray-800 p-4 rounded-lg">✅ Affordable, Transparent Pricing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who Is This For -->
+  <section id="who" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8">
+      <div class="md:w-1/2 order-last md:order-first fade-in">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Target Audience" class="w-full rounded-xl overlap-image">
+      </div>
+      <div class="md:w-1/2 section-card fade-in">
+        <h2 class="text-4xl font-bold mb-6 neon-text">🏆 Who Is This For?</h2>
+        <p class="text-lg">CreAItive is perfect for:</p>
+        <ul class="list-none space-y-2 text-lg">
+          <li>🏪 Small business owners</li>
+          <li>🎤 Coaches & trainers</li>
+          <li>⚖️ Doctors, lawyers, consultants</li>
+          <li>🏡 Real estate agents</li>
+          <li>📲 Anyone who wants to grow their brand on Instagram</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto section-card fade-in">
+      <h2 class="text-4xl font-bold mb-6 neon-text">📈 How It Works – Our 3-Step Flow</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-4 rounded-lg text-center">
+          <p class="text-2xl font-bold mb-2">1️⃣</p>
+          <p class="text-lg">Discovery Call → We understand your business & goals</p>
+        </div>
+        <div class="bg-gray-800 p-4 rounded-lg text-center">
+          <p class="text-2xl font-bold mb-2">2️⃣</p>
+          <p class="text-lg">Avatar Creation → We design your personal AI avatar</p>
+        </div>
+        <div class="bg-gray-800 p-4 rounded-lg text-center">
+          <p class="text-2xl font-bold mb-2">3️⃣</p>
+          <p class="text-lg">Content Engine → 8 videos per month, published directly on your Instagram</p>
+        </div>
+      </div>
+      <p class="text-lg mt-6 text-center">Result? 🎯 More followers, more engagement, more leads, a brand people trust.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto section-card fade-in">
+      <h2 class="text-4xl font-bold mb-6 neon-text">💡 What Our Clients Say</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="flex items-start gap-4">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client 1" class="w-16 h-16 rounded-full border-2 border-purple-500">
+          <p class="text-lg italic">“In just 2 months, I started getting DMs from real customers. My brand feels alive now.” – Local Business Owner</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client 2" class="w-16 h-16 rounded-full border-2 border-purple-500">
+          <p class="text-lg italic">“The AI avatar blew my mind. I never thought I could be this consistent without stress.” – Entrepreneur</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto section-card fade-in">
+      <h2 class="text-4xl font-bold mb-6 neon-text">✨ Frequently Asked Questions</h2>
+      <div class="space-y-6">
+        <div>
+          <h3 class="text-xl font-semibold text-purple-400">Do I need to be tech-savvy?</h3>
+          <p class="text-lg">Nope. We handle everything. You just record 4 short clips per month, we do the rest.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-purple-400">Is AI safe for my brand?</h3>
+          <p class="text-lg">100%. We use your real voice & face, keeping it authentic and trustworthy.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-purple-400">How fast can I see results?</h3>
+          <p class="text-lg">Usually within 3 months, you’ll notice more engagement & leads.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section id="cta" class="py-20 px-6 text-center">
+    <div class="max-w-6xl mx-auto section-card fade-in">
+      <h2 class="text-4xl font-bold mb-6 neon-text">🚀 Ready to Build Your Brand?</h2>
+      <p class="text-lg mb-4">📲 Message us now on WhatsApp: +91 8590345468</p>
+      <p class="text-lg mb-8">👉 Don’t just run a business. Become the face of it.</p>
+      <a href="https://wa.me/918590345468" class="glow-button text-lg font-semibold">Get Started Now</a>
+    </div>
+  </section>
+
+  <script>
+    // Enhanced fade-in animation on scroll
+    const fadeIns = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    fadeIns.forEach(element => observer.observe(element));
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
